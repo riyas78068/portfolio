@@ -25,7 +25,7 @@ const projects = [
     title: 'Personal Portfolio',
     description: 'A modern portfolio website with an interactive hero, responsive layouts, and smooth navigation.',
     tech: 'React · Tailwind · Vite',
-    link: "https://riyas78068.github.io/portfolio"
+    link: "https://portfolio-nu-woad-ribgnblrhz.vercel.app/"
   },
   {
     title: 'Fresh Bite',
