@@ -1,0 +1,1 @@
+export var img = "https://ik.imagekit.io/zioyngcve/riyas.image.png"
